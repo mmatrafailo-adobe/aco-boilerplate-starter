@@ -1,0 +1,4 @@
+/*! Copyright 2025 Adobe
+All Rights Reserved. */
+import{f as p,g as m,r as n,s as i,a as c,b as f}from"./chunks/fetch-error.js";import{f as d}from"./chunks/fetchUserPermissions.js";import{c as h,g as u}from"./chunks/getCustomerCompany.js";import{d as y,g as x,u as G}from"./chunks/getCompanyUsers.js";import{g as U,a as v,u as E}from"./chunks/getCountries.js";import{v as H}from"./chunks/validateCompanyEmail.js";import"@dropins/tools/fetch-graphql.js";import"@dropins/tools/event-bus.js";const t=async(e={})=>({success:!0,config:e});export{h as checkIsCompanyEnabled,y as deleteCompanyUser,p as fetchGraphQl,d as fetchUserPermissions,U as getCompany,x as getCompanyUsers,m as getConfig,v as getCountries,u as getCustomerCompany,t as initialize,n as removeFetchGraphQlHeader,i as setEndpoint,c as setFetchGraphQlHeader,f as setFetchGraphQlHeaders,E as updateCompany,G as updateCompanyUserStatus,H as validateCompanyEmail};
+//# sourceMappingURL=api.js.map
