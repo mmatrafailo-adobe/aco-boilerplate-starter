@@ -1,6 +1,6 @@
 mountpoints:
   /:
-    url: https://content.da.live/mmatrafailo-adobe/aco-boilerplate-starter/
+    url: https://content.da.live/mmatrafailo-adobe/aco-boilerplate-starter-storefront/
     type: markup
 
 folders:
