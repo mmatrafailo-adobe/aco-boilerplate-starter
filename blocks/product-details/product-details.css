@@ -29,6 +29,7 @@
 
 .product-details__price {
   margin-top: var(--spacing-medium);
+  color: red
 }
 
 .product-details__gallery .pdp-carousel {
